@@ -1,135 +1,74 @@
 <div align="center">
-
-# KHOI. MOTORS
-
-**P E R F O R M A N C E &nbsp; E D I T I O N**
-
-*Đam mê. Không giới hạn.*
-
-**MultiScreenApp · Bộ sưu tập xe hơi**
-
-<a href="https://snack.expo.dev/@lengockhoi0601/multiscreenapp">
-  <img alt="Mở ứng dụng MultiScreenApp trên Expo Snack" src="https://img.shields.io/badge/EXPO-MultiScreenApp-C91528?style=for-the-badge&logo=expo&logoColor=white">
-</a>
-
-<img alt="Expo SDK 54" src="https://img.shields.io/badge/SDK-54-151515?style=flat-square">
-<img alt="React Native" src="https://img.shields.io/badge/React%20Native-Mobile%20UI-151515?style=flat-square&logo=react&logoColor=white">
-<img alt="React Navigation" src="https://img.shields.io/badge/Navigation-Stack%20%2B%20Tab-C91528?style=flat-square">
-
-**Lê Ngọc Khôi &nbsp;·&nbsp; CDCNTT18B16**
-
+  <img src="https://img.shields.io/badge/KHOI%20MOTORS-PERSONAL%20GARAGE-C91528?style=for-the-badge&logoColor=white&labelColor=151515" alt="KHOI MOTORS — Personal Garage">
 </div>
+
+<h1 align="center">KHOI. MOTORS</h1>
+<h3 align="center">P E R F O R M A N C E &nbsp; E D I T I O N</h3>
+<p align="center"><i>Đam mê. Không giới hạn.</i></p>
+
+<p align="center">
+  Một showroom thu nhỏ. Sáu mẫu xe mơ ước. Một bộ sưu tập mang dấu ấn riêng.
+</p>
+
+<p align="center">
+  <a href="https://snack.expo.dev/@lengockhoi0601/multiscreenapp">
+    <img src="https://img.shields.io/badge/EXPO%20SNACK-TR%E1%BA%A2I%20NGHI%E1%BB%86M%20%E1%BB%A8NG%20D%E1%BB%A4NG-C91528?style=for-the-badge&logo=expo&logoColor=white&labelColor=151515" alt="Trải nghiệm MultiScreenApp trên Expo Snack">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React%20Native-151515?style=flat-square&logo=react&logoColor=white" alt="React Native">
+  <img src="https://img.shields.io/badge/Expo-SDK%2054-151515?style=flat-square&logo=expo" alt="Expo SDK 54">
+  <img src="https://img.shields.io/badge/Navigation-Stack%20%2B%20Tab-C91528?style=flat-square" alt="Stack và Tab Navigation">
+</p>
+
+<p align="center"><b>DESIGNED BY LÊ NGỌC KHÔI</b><br>CDCNTT18B16 · Bài 02 / BT04</p>
 
 ---
 
-## 01 / Thông tin bài thực hành
+## 01 — Dấu ấn cá nhân
 
-| Nội dung | Thông tin |
+Em lựa chọn đề tài **bộ sưu tập xe hơi** để kết hợp sở thích cá nhân với kiến thức thiết kế giao diện React Native. Thay vì một danh sách dữ liệu đơn thuần, em xây dựng KHOI MOTORS như một catalogue showroom thể thao: hình ảnh xe là điểm nhấn, thông số được trình bày rõ ràng và mỗi mẫu xe có một hồ sơ riêng.
+
+Màu đỏ thể hiện cá tính thể thao, màu đen tạo sự mạnh mẽ, còn nền trắng giúp tổng thể tinh gọn. Màn hình **My Garage** là không gian lưu giữ những chiếc xe yêu thích, đồng thời là nơi thể hiện thông tin sinh viên của em.
+
+| 06 MẪU XE | 04 MÀN HÌNH | 03 TAB CHÍNH |
+| :---: | :---: | :---: |
+| Bộ sưu tập cá nhân | Home · List · Detail · Profile | Trang chủ · Bộ sưu tập · Cá nhân |
+
+### Hồ sơ bài nộp
+
+| Thông tin | Nội dung |
 | :--- | :--- |
 | Sinh viên | **Lê Ngọc Khôi** |
 | MSSV | **CDCNTT18B16** |
-| Học phần | React Native |
 | Bài học | Bài 02 — Xây dựng giao diện ứng dụng với React Native |
 | Bài tập | BT04 — Xây dựng ứng dụng nhiều màn hình |
 | Tên bài nộp | **MultiScreenApp** |
-| Đề tài | KHOI MOTORS — Bộ sưu tập xe hơi |
+| Đề tài | KHOI MOTORS — Performance Edition |
 | Môi trường | Expo Snack · SDK 54 |
-| Link ứng dụng | [Mở MultiScreenApp trên Expo Snack](https://snack.expo.dev/@lengockhoi0601/multiscreenapp) |
+| Link Expo | [snack.expo.dev/@lengockhoi0601/multiscreenapp](https://snack.expo.dev/@lengockhoi0601/multiscreenapp) |
 
-## 02 / Ý tưởng thiết kế
+### Bộ sưu tập của Khôi
 
-KHOI MOTORS là bộ sưu tập những chiếc xe mơ ước của em, được xây dựng với cảm hứng từ catalogue và showroom xe thể thao cao cấp. Em lựa chọn phong cách **Performance Edition**, kết hợp hình ảnh xe nổi bật, cách trình bày thông số rõ ràng và bộ màu trắng – đen – đỏ mang dấu ấn cá nhân.
-
-Ứng dụng gồm sáu mẫu xe: Porsche 911 GT3 RS, Ferrari SF90 Stradale, Lamborghini Revuelto, BMW M4 Competition, Mercedes-AMG GT 63 4MATIC+ và Nissan GT-R NISMO. Người dùng có thể khám phá danh sách, xem hồ sơ từng xe và lưu những mẫu xe yêu thích vào **My Garage**.
-
-| Màu chủ đạo | Mã màu | Vai trò |
-| :--- | :---: | :--- |
-| Trắng ngà | `#F7F7F5` | Nền ứng dụng |
-| Trắng | `#FFFFFF` | Thẻ xe, khối nội dung |
-| Đen | `#151515` | Tiêu đề, chữ và các thành phần chính |
-| Đỏ hiệu suất | `#C91528` | Điểm nhấn, nút, biểu tượng và tab đang chọn |
-| Xám | `#686B6E` | Mô tả và thông tin phụ |
-
-### Đối chiếu yêu cầu đề bài
-
-| Yêu cầu | Cách triển khai |
-| :--- | :--- |
-| HomeScreen | Trang chủ với xe nổi bật và bộ sưu tập |
-| ListScreen | Danh sách xe, cho phép chọn một mẫu xe |
-| DetailScreen | Hiển thị thông tin và thông số của xe được chọn |
-| Nút quay lại | `navigation.goBack()` |
-| Stack Navigation | Điều hướng từ trang chủ hoặc danh sách đến chi tiết |
-| Bottom Tab Navigation (nâng cao) | Trang chủ · Bộ sưu tập · Cá nhân |
-| Link Expo và tên MultiScreenApp | Được cung cấp tại mục 01 |
-| Code và hình ảnh thay đổi giao diện | Minh họa trong các mục 03–06 |
+| Mẫu xe | Quốc gia | Mẫu xe | Quốc gia |
+| :--- | :---: | :--- | :---: |
+| Porsche 911 GT3 RS | Đức | BMW M4 Competition | Đức |
+| Ferrari SF90 Stradale | Ý | Mercedes-AMG GT 63 4MATIC+ | Đức |
+| Lamborghini Revuelto | Ý | Nissan GT-R NISMO | Nhật Bản |
 
 ---
 
-## 03 / Kiến trúc điều hướng
+## 02 — Khám phá giao diện
 
-Ứng dụng sử dụng Stack Navigation kết hợp Bottom Tab Navigation. Ba màn hình chính nằm trong `MainTabs`; khi người dùng chọn một mẫu xe, Stack mở `DetailScreen` ở phía trên. Điều này cho phép trở về màn hình trước mà không làm mất luồng điều hướng đang sử dụng.
+### HOME / COLLECTION
 
-```text
-App
-└── NavigationContainer
-    └── Stack.Navigator
-        ├── Main — MainTabs
-        │   ├── Home — HomeScreen
-        │   ├── List — ListScreen
-        │   └── Profile — ProfileScreen
-        └── Detail — DetailScreen
-```
+| **Trang chủ — HomeScreen** | **Bộ sưu tập — ListScreen** |
+| :---: | :---: |
+| <img src="./images/01-home.png" alt="Trang chủ KHOI MOTORS với Porsche nổi bật" width="290"> | <img src="./images/02-list.png" alt="Danh sách xe trong KHOI MOTORS" width="290"> |
+| Hình 01 · Xe nổi bật và lời chào cá nhân | Hình 02 · Danh sách mẫu xe, tìm kiếm và bộ lọc |
 
-### Stack Navigation
-
-Trích đoạn khai báo Stack trong `App.js`:
-
-```jsx
-<Stack.Navigator
-  screenOptions={{
-    headerShown: false,
-    contentStyle: { backgroundColor: C.bg },
-    animation: 'slide_from_right',
-  }}
->
-  <Stack.Screen name="Main" component={MainTabs} />
-  <Stack.Screen name="Detail" component={DetailScreen} />
-</Stack.Navigator>
-```
-
-### Bottom Tab Navigation
-
-Ba màn hình chính được khai báo trong `MainTabs`:
-
-```jsx
-<Tab.Screen
-  name="Home"
-  component={HomeScreen}
-  options={{ title: 'Trang chủ' }}
-/>
-<Tab.Screen
-  name="List"
-  component={ListScreen}
-  options={{ title: 'Bộ sưu tập' }}
-/>
-<Tab.Screen
-  name="Profile"
-  component={ProfileScreen}
-  options={{ title: 'Cá nhân' }}
-/>
-```
-
-Màu của tab đang được chọn là `C.red`; tab chưa được chọn sử dụng `C.muted`. Biểu tượng tương ứng được hiển thị bằng Ionicons.
-
----
-
-## 04 / Bốn màn hình chính
-
-> Các đoạn code bên dưới được trích chọn và rút gọn cách xuống dòng từ `App.js` để tập trung vào phần giao diện và chức năng cần minh họa.
-
-### 4.1. HomeScreen — Trang chủ
-
-Trang chủ mang dấu ấn cá nhân với lời chào Khôi, khẩu hiệu “Đam mê. Không giới hạn.” và chiếc Porsche 911 GT3 RS nổi bật. Các component `CarPhoto`, `FavoriteButton`, `Metrics` và `Button` được kết hợp để tạo thành khu vực giới thiệu xe.
+**HomeScreen** sử dụng chiếc Porsche 911 GT3 RS làm điểm nhấn. Các component `CarPhoto`, `FavoriteButton`, `Metrics` và `Button` được kết hợp để tạo thẻ xe nổi bật.
 
 ```jsx
 const featured = CARS[0];
@@ -145,15 +84,7 @@ const featured = CARS[0];
 />
 ```
 
-<p align="center">
-  <img src="./images/01-home.png" alt="HomeScreen — Trang chủ KHOI MOTORS" width="310">
-  <br>
-  <em>Hình 01. Giao diện trang chủ và mẫu xe nổi bật.</em>
-</p>
-
-### 4.2. ListScreen — Bộ sưu tập
-
-Mỗi mẫu xe được hiển thị bằng component `CarCard`. Danh sách lấy từ kết quả trả về của hàm `selectCars`, cho phép tái sử dụng giao diện thẻ xe khi dữ liệu thay đổi.
+**ListScreen** tạo danh sách từ kết quả lọc dữ liệu. Mỗi xe được hiển thị thông qua cùng một component `CarCard`, giúp các thẻ giữ thống nhất về bố cục.
 
 ```jsx
 {results.map((car) => (
@@ -165,7 +96,14 @@ Mỗi mẫu xe được hiển thị bằng component `CarCard`. Danh sách lấ
 ))}
 ```
 
-Khi nhấn vào thẻ xe, ứng dụng truyền mã xe sang màn hình Detail:
+### VEHICLE DETAILS / BACK
+
+| **Chi tiết — DetailScreen** | **Trở về — ListScreen** |
+| :---: | :---: |
+| <img src="./images/03-detail.png" alt="Chi tiết mẫu xe Porsche 911 GT3 RS" width="290"> | <img src="./images/04-back.png" alt="Trở về danh sách xe sau khi nhấn quay lại" width="290"> |
+| Hình 03 · Hồ sơ xe được lựa chọn | Hình 04 · Kết quả sau khi nhấn quay lại |
+
+Khi người dùng chọn một mục, mã xe được truyền qua tham số điều hướng. Màn hình chi tiết sử dụng mã đó để tìm đúng thông tin xe.
 
 ```jsx
 const goDetail = (navigation, car) =>
@@ -174,21 +112,14 @@ const goDetail = (navigation, car) =>
   });
 ```
 
-<p align="center">
-  <img src="./images/02-list.png" alt="ListScreen — Danh sách các mẫu xe" width="310">
-  <br>
-  <em>Hình 02. Danh sách xe trong bộ sưu tập.</em>
-</p>
-
-### 4.3. DetailScreen — Hồ sơ mẫu xe và quay lại
-
-`DetailScreen` nhận `carId` qua `route.params`, sau đó tìm mẫu xe tương ứng trong mảng dữ liệu. Người dùng có thể xem ảnh, thông số, mô tả, điểm đặc biệt và lưu xe vào garage.
-
 ```jsx
+// Trong DetailScreen
 const car = CARS.find(
   (c) => c.id === route.params?.carId
 );
 ```
+
+Nút quay lại gọi `navigation.goBack()` và đưa người dùng về màn hình trước đó.
 
 ```jsx
 <Touch
@@ -200,59 +131,40 @@ const car = CARS.find(
 </Touch>
 ```
 
-<div align="center">
+### MY GARAGE / FAVORITES
 
-| Mở chi tiết xe | Nhấn nút quay lại |
+| **Cá nhân — ProfileScreen** | **Garage yêu thích** |
 | :---: | :---: |
-| <img src="./images/03-detail.png" alt="DetailScreen — Chi tiết mẫu xe" width="280"> | <img src="./images/04-back.png" alt="Trở về ListScreen" width="280"> |
-| *Hình 03. Màn hình chi tiết.* | *Hình 04. Trở về danh sách.* |
+| <img src="./images/05-profile.png" alt="Trang cá nhân Lê Ngọc Khôi CDCNTT18B16" width="290"> | <img src="./images/09-favorite.png" alt="Các mẫu xe đã lưu trong My Garage" width="290"> |
+| Hình 05 · Thẻ thành viên KHOI MOTORS | Hình 09 · Bộ sưu tập thay đổi khi lưu xe yêu thích |
 
-</div>
-
-Hai hình minh họa luồng Stack Navigation: chọn xe từ danh sách → xem chi tiết → quay lại màn hình trước.
-
-### 4.4. ProfileScreen — My Garage
-
-Trang cá nhân hiển thị tên **Lê Ngọc Khôi**, MSSV **CDCNTT18B16**, số lượng xe đã lưu và các mẫu xe trong garage yêu thích.
+Trang cá nhân hiển thị thông tin sinh viên, số lượng xe đã lưu và những mẫu xe mà người dùng đánh dấu yêu thích. Đây là màn hình mở rộng ngoài ba màn hình bắt buộc.
 
 ```jsx
-const { favorites, ready, storageError } = useGarage();
+<Text style={s.memberName}>Lê Ngọc Khôi</Text>
+<Text style={s.memberCode}>CDCNTT18B16</Text>
+```
 
+```jsx
 const saved = CARS.filter((c) =>
   favorites.includes(c.id)
 );
 ```
 
-```jsx
-<Text style={s.memberName}>
-  Lê Ngọc Khôi
-</Text>
-
-<Text style={s.memberCode}>
-  CDCNTT18B16
-</Text>
-```
-
-<p align="center">
-  <img src="./images/05-profile.png" alt="ProfileScreen — Hồ sơ Lê Ngọc Khôi" width="310">
-  <br>
-  <em>Hình 05. Trang cá nhân được thiết kế theo phong cách thẻ thành viên KHOI MOTORS.</em>
-</p>
-
 ---
 
-## 05 / Các thành phần và sự thay đổi giao diện
+## 03 — Từ component đến giao diện
 
-### 5.1. View, Text, Image và StyleSheet — thiết kế thẻ xe
+> Các đoạn code trong tài liệu là trích đoạn minh họa từ `App.js`, được rút gọn cách xuống dòng để tập trung vào nội dung bài thực hành.
 
-Các thành phần cơ bản của React Native được sử dụng để xây dựng giao diện nhất quán. `CarCard` kết hợp hình ảnh, tên hãng, tên xe và các thông tin tóm tắt; `CarPhoto` đảm nhiệm hiển thị ảnh.
+### Hình ảnh và bố cục: View · Text · Image · StyleSheet
+
+`CarCard` chịu trách nhiệm bố trí thẻ xe. `View` tạo các nhóm nội dung, `Text` hiển thị tên xe và `CarPhoto` xử lý ảnh. Ảnh dùng chế độ `contain` để ưu tiên hiển thị đầy đủ thân xe, có thêm ảnh dự phòng khi tải thất bại.
 
 ```jsx
 <CarPhoto
   car={car}
-  style={{
-    aspectRatio: compact ? 1.4 : 1.67,
-  }}
+  style={{ aspectRatio: compact ? 1.4 : 1.67 }}
 />
 
 <Text style={s.brandLabel}>
@@ -267,7 +179,7 @@ Các thành phần cơ bản của React Native được sử dụng để xây 
 </Text>
 ```
 
-Trong `CarPhoto`, thuộc tính `resizeMode` nhận giá trị `mode` (mặc định là `contain`). Ảnh sử dụng URL, có ảnh dự phòng và thông báo thử lại khi tải thất bại.
+Trong `CarPhoto`, thành phần `Image` sử dụng nguồn ảnh theo số lần thử tải:
 
 ```jsx
 <Image
@@ -283,7 +195,7 @@ Trong `CarPhoto`, thuộc tính `resizeMode` nhận giá trị `mode` (mặc đ�
 />
 ```
 
-Trích đoạn `StyleSheet` định dạng thẻ xe và tiêu đề:
+Trích đoạn định dạng thẻ xe:
 
 ```jsx
 carCard: {
@@ -293,7 +205,6 @@ carCard: {
   borderRadius: 10,
   overflow: 'hidden',
 },
-
 carName: {
   fontSize: 26,
   fontWeight: '900',
@@ -303,75 +214,11 @@ carName: {
 },
 ```
 
-Hình 01, 02 và 03 ở mục 04 minh họa cách các thành phần trên phối hợp tạo ra giao diện xe thống nhất giữa các màn hình.
+Kết quả thể hiện ở **Hình 01–03**: ảnh, tiêu đề và thẻ nội dung có cách trình bày nhất quán giữa các màn hình nhưng vẫn thay đổi theo vai trò của component.
 
-### 5.2. TextInput — thay đổi kết quả tìm kiếm
+### Phản hồi khi nhấn: Pressable · FavoriteButton
 
-Khi người dùng nhập từ khóa, `onChangeText` cập nhật state `query`. Hàm lọc sử dụng từ khóa để cập nhật danh sách hiển thị, không yêu cầu tải lại ứng dụng.
-
-```jsx
-const [query, setQuery] = useState('');
-
-<TextInput
-  value={query}
-  onChangeText={setQuery}
-  placeholder="Tìm tên xe, hãng, quốc gia..."
-  placeholderTextColor={C.muted}
-  style={s.searchInput}
-  autoCapitalize="none"
-  autoCorrect={false}
-  accessibilityLabel="Tìm kiếm xe"
-/>
-```
-
-<div align="center">
-
-| Trước: danh sách đầy đủ | Sau: nhập từ khóa Ferrari |
-| :---: | :---: |
-| <img src="./images/02-list.png" alt="Danh sách trước tìm kiếm" width="280"> | <img src="./images/06-search.png" alt="Kết quả tìm kiếm Ferrari" width="280"> |
-| *Hình 02. Chưa tìm kiếm.* | *Hình 06. Kết quả thay đổi theo từ khóa.* |
-
-</div>
-
-### 5.3. Bộ lọc và sắp xếp — thay đổi dữ liệu hiển thị
-
-Các nút chọn thương hiệu cập nhật state `brand`. Thuộc tính `selected` và style `s.activeChip` phản ánh lựa chọn hiện tại.
-
-```jsx
-const [brand, setBrand] = useState('Tất cả');
-
-<Touch
-  key={b}
-  onPress={() => setBrand(b)}
-  selected={brand === b}
-  style={[s.chip, brand === b && s.activeChip]}
->
-  <Text style={[s.chipText, brand === b && s.white]}>
-    {b}
-  </Text>
-</Touch>
-```
-
-Hàm `selectCars` kiểm tra thương hiệu, xuất xứ, từ khóa và trạng thái yêu thích. Khi chọn sắp xếp theo công suất, mảng kết quả được sắp xếp theo giá trị quy đổi sang kW.
-
-```javascript
-if (sort === 'power') {
-  data.sort((a, b) => b.kw - a.kw);
-}
-```
-
-<div align="center">
-
-| Lọc theo thương hiệu | Sắp xếp theo công suất |
-| :---: | :---: |
-| <img src="./images/07-filter.png" alt="Danh sách đã lọc theo thương hiệu" width="280"> | <img src="./images/08-sort.png" alt="Danh sách sắp xếp theo công suất" width="280"> |
-| *Hình 07. Kết quả lọc.* | *Hình 08. Thứ tự xe thay đổi.* |
-
-</div>
-
-### 5.4. Pressable và FavoriteButton — thay đổi trạng thái yêu thích
-
-Component `Touch` sử dụng `Pressable` và bổ sung hiệu ứng thay đổi độ trong suốt, thu nhỏ nhẹ khi người dùng nhấn.
+Component `Touch` sử dụng `Pressable` để xử lý sự kiện nhấn và tạo hiệu ứng phản hồi trực quan. Khi nhấn, thành phần giảm độ trong suốt và thu nhỏ nhẹ.
 
 ```jsx
 <Pressable
@@ -390,7 +237,7 @@ Component `Touch` sử dụng `Pressable` và bổ sung hiệu ứng thay đổi
 </Pressable>
 ```
 
-Trong `FavoriteButton`, biểu tượng trái tim được thay đổi theo trạng thái `saved`. Khi xe được yêu thích, icon chuyển thành hình trái tim đặc và sử dụng màu đỏ chủ đạo.
+Khi thay đổi trạng thái yêu thích, `FavoriteButton` chuyển từ biểu tượng trái tim rỗng sang trái tim đặc màu đỏ:
 
 ```jsx
 const saved = favorites.includes(car.id);
@@ -414,17 +261,68 @@ function toggleFavorite(id) {
 }
 ```
 
-Danh sách yêu thích được dùng chung thông qua Context API và lưu bằng AsyncStorage khi bộ nhớ thiết bị khả dụng.
+Context API chia sẻ trạng thái yêu thích giữa các màn hình; AsyncStorage lưu danh sách khi bộ nhớ thiết bị khả dụng. **Hình 05 và 09** minh họa trang cá nhân cập nhật theo dữ liệu yêu thích.
 
-<p align="center">
-  <img src="./images/09-favorite.png" alt="My Garage — Bộ sưu tập xe yêu thích" width="310">
-  <br>
-  <em>Hình 09. Những mẫu xe được lưu vào Garage yêu thích; giao diện được cập nhật theo state.</em>
-</p>
+---
 
-### 5.5. View, Text và ScrollView — hiển thị thông số kỹ thuật
+## 04 — Giao diện thay đổi theo tương tác
 
-Màn hình chi tiết sử dụng `ScrollView` để người dùng có thể cuộn xem nội dung dài. Các thông số được tạo thành từng dòng từ mảng `rows`, kết hợp `View` và `Text`.
+### Tìm kiếm và lọc mẫu xe
+
+| **Tìm kiếm — TextInput** | **Lọc — Brand Filter** |
+| :---: | :---: |
+| <img src="./images/06-search.png" alt="Kết quả tìm kiếm Ferrari" width="290"> | <img src="./images/07-filter.png" alt="Kết quả lọc xe theo thương hiệu" width="290"> |
+| Hình 06 · Danh sách thay đổi theo từ khóa | Hình 07 · Danh sách thay đổi theo thương hiệu |
+
+So với danh sách đầy đủ ở Hình 02, việc nhập từ khóa hoặc chọn thương hiệu làm thay đổi tập dữ liệu hiển thị.
+
+```jsx
+const [query, setQuery] = useState('');
+const [brand, setBrand] = useState('Tất cả');
+
+<TextInput
+  value={query}
+  onChangeText={setQuery}
+  placeholder="Tìm tên xe, hãng, quốc gia..."
+  placeholderTextColor={C.muted}
+  style={s.searchInput}
+  autoCapitalize="none"
+  autoCorrect={false}
+  accessibilityLabel="Tìm kiếm xe"
+/>
+```
+
+```jsx
+<Touch
+  key={b}
+  onPress={() => setBrand(b)}
+  selected={brand === b}
+  style={[s.chip, brand === b && s.activeChip]}
+>
+  <Text style={[s.chipText, brand === b && s.white]}>
+    {b}
+  </Text>
+</Touch>
+```
+
+Component được render lại thông qua state; hàm `selectCars` lọc tên xe, thương hiệu, quốc gia và trạng thái yêu thích. Khi không có kết quả, ứng dụng hiển thị trạng thái rỗng để người dùng có thể đặt lại bộ lọc.
+
+### Sắp xếp và thông số kỹ thuật
+
+| **Sắp xếp theo công suất** | **Thông số kỹ thuật chi tiết** |
+| :---: | :---: |
+| <img src="./images/08-sort.png" alt="Các mẫu xe được sắp xếp theo công suất" width="290"> | <img src="./images/10-specifications.png" alt="Thông số kỹ thuật của xe trong DetailScreen" width="290"> |
+| Hình 08 · Thứ tự thẻ xe thay đổi | Hình 10 · Các thông số được bố trí thành bảng |
+
+Khi chọn công suất, dữ liệu được sắp xếp theo công suất quy đổi sang kW để so sánh thống nhất giữa các mẫu xe.
+
+```javascript
+if (sort === 'power') {
+  data.sort((a, b) => b.kw - a.kw);
+}
+```
+
+DetailScreen dùng `ScrollView` để cuộn nội dung dài và tạo từng dòng thông số từ mảng dữ liệu `rows`.
 
 ```jsx
 <View style={s.table}>
@@ -437,40 +335,51 @@ Màn hình chi tiết sử dụng `ScrollView` để người dùng có thể cu
 </View>
 ```
 
-<p align="center">
-  <img src="./images/10-specifications.png" alt="Bảng thông số kỹ thuật và thông tin xe" width="310">
-  <br>
-  <em>Hình 10. Thông số kỹ thuật trong DetailScreen.</em>
-</p>
-
 ---
 
-## 06 / So sánh giao diện trước và sau thay đổi màu sắc
+## 05 — Performance Design System
 
-Để minh chứng sự thay đổi giao diện của các thành phần và component, em thử nghiệm hai thuộc tính `red` và `redLight` trong đối tượng màu `C`. Hai ảnh được chụp ở cùng một màn hình, giữ nguyên bố cục và dữ liệu để quan sát tác động của việc thay đổi màu.
+Bộ màu chủ đạo là dấu ấn thị giác của KHOI MOTORS. Các màn hình sử dụng chung một đối tượng màu `C` để hạn chế việc lặp lại mã màu ở nhiều vị trí.
 
-### Trước — màu xanh thử nghiệm
+| Màu | Mã HEX | Ứng dụng |
+| :--- | :---: | :--- |
+| Trắng ngà | `#F7F7F5` | Nền |
+| Trắng | `#FFFFFF` | Thẻ xe và khối nội dung |
+| Đen | `#151515` | Tiêu đề và chữ chính |
+| Đỏ hiệu suất | `#C91528` | Điểm nhấn, biểu tượng, nút chính |
+| Đỏ nhạt | `#FBECEF` | Nền trạng thái được chọn |
+| Xám | `#686B6E` | Chữ phụ và trạng thái chưa chọn |
+
+### Thử nghiệm thay đổi màu sắc — Trước / Sau
+
+Để minh chứng yêu cầu **sự thay đổi giao diện của các thành phần trong component và các component**, em thử nghiệm đổi hai giá trị màu nhấn từ đỏ sang xanh, chụp giao diện, sau đó khôi phục màu đỏ chính thức. Bố cục và dữ liệu được giữ nguyên trong phép so sánh.
+
+| **BEFORE · Màu xanh thử nghiệm** | **AFTER · Màu đỏ Performance** |
+| :---: | :---: |
+| <img src="./images/11-style-before.png" alt="Giao diện màu xanh thử nghiệm" width="290"> | <img src="./images/12-style-after.png" alt="Giao diện màu đỏ chính thức" width="290"> |
+| Hình 11 · `#2563EB` | Hình 12 · `#C91528` |
+
+**Code trước khi khôi phục màu đỏ:**
 
 ```javascript
 red: '#2563EB',
 redLight: '#EFF6FF',
 ```
 
-### Sau — màu đỏ Performance Edition
+**Code giao diện cuối cùng:**
 
 ```javascript
 red: '#C91528',
 redLight: '#FBECEF',
 ```
 
-Những thuộc tính màu được dùng lại trong nhiều component. Ví dụ, `filterActive` định dạng bộ lọc đang mở và `brandLabel` định dạng tên thương hiệu:
+Các thành phần tham chiếu đến bộ màu chung tự động nhận màu mới:
 
 ```jsx
 filterActive: {
   borderColor: C.red,
   backgroundColor: C.redLight,
 },
-
 brandLabel: {
   fontSize: 11,
   color: C.red,
@@ -484,35 +393,81 @@ tabBarActiveTintColor: C.red,
 tabBarInactiveTintColor: C.muted,
 ```
 
-<div align="center">
-
-| Trước — màu xanh thử nghiệm | Sau — màu đỏ chủ đạo |
-| :---: | :---: |
-| <img src="./images/11-style-before.png" alt="Giao diện thử nghiệm màu xanh" width="280"> | <img src="./images/12-style-after.png" alt="Giao diện chính thức màu đỏ KHOI MOTORS" width="280"> |
-| *Hình 11. Trước khi đổi màu nhấn.* | *Hình 12. Sau khi khôi phục màu đỏ.* |
-
-</div>
-
-**Nhận xét:** Việc dùng một bộ màu chung giúp các thành phần như nhãn thương hiệu, biểu tượng, nút bấm và tab đang chọn thay đổi đồng bộ mà không phải sửa riêng từng component. Phiên bản nộp bài giữ màu đỏ `#C91528`, phù hợp với phong cách thể thao của KHOI MOTORS.
+**Nhận xét của em:** Thử nghiệm cho thấy chỉ cần thay đổi màu trong Design System, các thành phần phụ thuộc vào màu nhấn sẽ cập nhật đồng bộ giữa các component. Em giữ lại màu đỏ vì phù hợp hơn với phong cách xe thể thao và nhận diện cá nhân của KHOI MOTORS.
 
 ---
 
-## 07 / Component tái sử dụng và công nghệ
+## 06 — Stack & Bottom Tab Navigation
 
-| Component / công nghệ | Vai trò |
+Ứng dụng kết hợp hai loại điều hướng. Bottom Tabs cho phép chuyển giữa ba màn hình chính; Native Stack mở màn hình chi tiết và hỗ trợ trở về màn hình trước.
+
+```text
+App
+└── NavigationContainer
+    └── Stack.Navigator
+        ├── Main / MainTabs
+        │   ├── Home    → HomeScreen
+        │   ├── List    → ListScreen
+        │   └── Profile → ProfileScreen
+        └── Detail      → DetailScreen
+```
+
+**Stack Navigation — khai báo trong App:**
+
+```jsx
+<Stack.Navigator
+  screenOptions={{
+    headerShown: false,
+    contentStyle: { backgroundColor: C.bg },
+    animation: 'slide_from_right',
+  }}
+>
+  <Stack.Screen name="Main" component={MainTabs} />
+  <Stack.Screen name="Detail" component={DetailScreen} />
+</Stack.Navigator>
+```
+
+**Bottom Tab Navigation — khai báo trong MainTabs:**
+
+```jsx
+<Tab.Screen
+  name="Home"
+  component={HomeScreen}
+  options={{ title: 'Trang chủ' }}
+/>
+<Tab.Screen
+  name="List"
+  component={ListScreen}
+  options={{ title: 'Bộ sưu tập' }}
+/>
+<Tab.Screen
+  name="Profile"
+  component={ProfileScreen}
+  options={{ title: 'Cá nhân' }}
+/>
+```
+
+Minh chứng điều hướng được trình bày ở Hình 01–05. Hình 02 → Hình 03 → Hình 04 thể hiện luồng chọn xe → xem chi tiết → quay lại.
+
+---
+
+## 07 — Tổng kết bài thực hành
+
+| Yêu cầu đề bài | Minh chứng |
 | :--- | :--- |
-| `HomeScreen`, `ListScreen`, `DetailScreen`, `ProfileScreen` | Bốn màn hình |
-| `CarCard` | Thẻ xe tái sử dụng trong danh sách và My Garage |
-| `CarPhoto` | Tải ảnh, xử lý lỗi ảnh và định dạng hiển thị |
-| `FavoriteButton`, `Touch`, `Button` | Xử lý thao tác và trạng thái nhấn |
-| `Metrics` | Hiển thị các chỉ số hiệu suất xe |
-| `Screen`, `BrandHeader`, `PageIntro` | Bố cục dùng chung |
-| React Navigation | Native Stack và Bottom Tabs |
-| Context API, React Hooks | Quản lý state dùng chung |
-| AsyncStorage | Lưu danh sách xe yêu thích |
-| Ionicons, StyleSheet | Biểu tượng và định dạng giao diện |
+| Thiết kế HomeScreen, ListScreen, DetailScreen | Hình 01, 02, 03 |
+| Chọn mục trong danh sách để xem chi tiết | `goDetail`, `route.params` — Hình 02, 03 |
+| Có nút quay lại | `navigation.goBack()` — Hình 04 |
+| Sử dụng Stack Navigation | Mục 06 |
+| Bổ sung Bottom Tab Navigation và Cá nhân | Mục 06 và Hình 05 |
+| Code và hình ảnh sự thay đổi giao diện | Mục 03–05, Hình 06–12 |
+| Link Expo và tên MultiScreenApp | Mục 01 |
 
-## 08 / Cấu trúc thư mục
+**Component tái sử dụng:** `CarCard`, `CarPhoto`, `FavoriteButton`, `Touch`, `Button`, `Metrics`, `BrandHeader`, `Screen`, `PageIntro`.
+
+**Công nghệ:** React Native, Expo Snack, React Navigation, Context API, React Hooks, AsyncStorage, Ionicons và StyleSheet.
+
+### Cấu trúc nộp bài
 
 ```text
 React-Native/
@@ -536,29 +491,17 @@ React-Native/
             └── 12-style-after.png
 ```
 
-### Trải nghiệm ứng dụng
+### Trải nghiệm
 
-1. Mở [MultiScreenApp trên Expo Snack](https://snack.expo.dev/@lengockhoi0601/multiscreenapp).
-2. Chọn thiết bị mô phỏng hoặc mở ứng dụng bằng Expo Go với SDK tương thích.
-3. Khám phá các tab **Trang chủ**, **Bộ sưu tập** và **Cá nhân**.
-4. Chọn một mẫu xe để xem chi tiết, thử nút quay lại, tìm kiếm, lọc, sắp xếp và yêu thích.
+Mở [MultiScreenApp trên Expo Snack](https://snack.expo.dev/@lengockhoi0601/multiscreenapp), chọn chế độ thiết bị tương thích, sau đó thử chuyển tab, chọn xe, xem chi tiết, quay lại, tìm kiếm, lọc, sắp xếp và lưu vào My Garage.
 
-### Ghi chú về dữ liệu, hình ảnh
-
-Bộ sưu tập là ứng dụng học tập, không phải cửa hàng bán xe hay garage sở hữu thật. Các đường dẫn nguồn thông số và ảnh được trình bày tại màn hình chi tiết. Thông số mang tính tham khảo theo phiên bản từng xe. Một số ảnh studio lấy từ các trang ô tô thương mại nên cần xác nhận quyền tái sử dụng trước khi công khai bản sao ảnh.
+*Ghi chú:* Đây là bộ sưu tập xe mơ ước phục vụ học tập, không phải cửa hàng hoặc garage sở hữu thật. Thông số là dữ liệu tham khảo theo phiên bản; nguồn ảnh và thông số được trình bày trong DetailScreen. Các ảnh studio từ trang ô tô thương mại cần được xác nhận quyền tái sử dụng trước khi công khai bản sao.
 
 ---
 
 <div align="center">
-
-**KHOI. MOTORS**
-
-*Đam mê. Không giới hạn.*
-
-**Lê Ngọc Khôi · CDCNTT18B16**
-
-Bài 02 · BT04 · MultiScreenApp
-
-[TRẢI NGHIỆM ỨNG DỤNG TRÊN EXPO](https://snack.expo.dev/@lengockhoi0601/multiscreenapp)
-
+  <img src="https://img.shields.io/badge/KHOI%20MOTORS-PERFORMANCE%20EDITION-C91528?style=for-the-badge&labelColor=151515" alt="KHOI MOTORS Performance Edition">
 </div>
+<p align="center"><b>Đam mê không chỉ nằm ở tốc độ, mà còn ở cách tạo nên trải nghiệm.</b></p>
+<p align="center">Lê Ngọc Khôi · CDCNTT18B16<br>Bài 02 / BT04 · MultiScreenApp</p>
+<p align="center"><a href="https://snack.expo.dev/@lengockhoi0601/multiscreenapp"><b>QUAY LẠI SHOWROOM →</b></a></p>

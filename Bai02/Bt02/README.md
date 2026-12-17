@@ -1,148 +1,149 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=181818&height=180&section=header&text=KHOI%20LEARNING%20APP&fontSize=42&fontColor=EFC43B&animation=fadeIn&desc=BAUHAUS%20STUDIO%202.0&descSize=16&descAlignY=75" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=181818&height=180&text=KHOI%20LEARNING%20APP&fontSize=40&fontColor=EFC43B&desc=BAUHAUS%20STUDIO%202.0&descSize=18&descAlignY=75" width="100%"/>
 
-<img src="https://img.shields.io/badge/BAUHAUS-D9362B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LEARNING-2149A0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CREATIVE-EFC43B?style=for-the-badge&labelColor=EFC43B"/>
-<img src="https://img.shields.io/badge/STUDIO_2.0-181818?style=for-the-badge"/>
+![Sáng tạo](https://img.shields.io/badge/SÁNG_TẠO-D9362B?style=for-the-badge)
+![Học tập](https://img.shields.io/badge/HỌC_TẬP-2149A0?style=for-the-badge)
+![Phát triển](https://img.shields.io/badge/PHÁT_TRIỂN-EFC43B?style=for-the-badge)
+![Cá nhân](https://img.shields.io/badge/CÁ_NHÂN-181818?style=for-the-badge)
 
 # KHOI LEARNING APP
 
-### Make learning an art.
+### Biến việc học thành một nghệ thuật.
 
-**PERSONAL LEARNING STUDIO — EST. 2026**
+*Make learning an art.*
 
-*Biến việc học thành một trải nghiệm sáng tạo.*
+**KHÔNG GIAN HỌC TẬP CÁ NHÂN — 2026**
 
-<br/>
+[![Trải nghiệm ứng dụng](https://img.shields.io/badge/TRẢI_NGHIỆM_ỨNG_DỤNG-D9362B?style=for-the-badge&logo=expo&logoColor=white)](https://snack.expo.dev/@lengockhoi0601/learningapp)
 
-[![Expo Snack](https://img.shields.io/badge/TRẢI_NGHIỆM_ỨNG_DỤNG-181818?style=for-the-badge&logo=expo&logoColor=white)](https://snack.expo.dev/@lengockhoi0601/learningapp)
-
-<br/>
-
-<img src="https://img.shields.io/badge/React_Native-2149A0?style=flat-square&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Expo-181818?style=flat-square&logo=expo&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-EFC43B?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Assignment-02-D9362B?style=flat-square"/>
+![React Native](https://img.shields.io/badge/React_Native-2149A0?style=flat-square&logo=react&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-181818?style=flat-square&logo=expo)
+![JavaScript](https://img.shields.io/badge/JavaScript-EFC43B?style=flat-square&logo=javascript&logoColor=black)
+![Bài tập](https://img.shields.io/badge/Bài_tập-02-D9362B?style=flat-square)
 
 </div>
 
 ---
 
-## 01 / PERSONAL IDENTITY
+## 01 / THÔNG TIN SINH VIÊN
 
-> **Mỗi dòng code là một bước tiến. Mỗi thiết kế là một dấu ấn cá nhân.**
+> Mỗi dòng code là một bước tiến.  
+> Mỗi thiết kế là một dấu ấn cá nhân.
 
 | Thông tin | Nội dung |
 | :--- | :--- |
-| **Sinh viên** | Lê Ngọc Khôi |
-| **MSSV** | CDCNTT18B16 |
-| **Ngành học** | Công nghệ thông tin |
-| **Môn học** | React Native |
-| **Bài tập** | Bài tập 2 — Thiết kế trang chủ ứng dụng học tập |
-| **Tên dự án** | LearningApp |
-| **Thương hiệu** | KHOI LEARNING APP |
-| **Phong cách** | Modern Bauhaus × Premium Editorial |
-| **Năm thực hiện** | 2026 |
+| Họ và tên | **Lê Ngọc Khôi** |
+| Mã số sinh viên | **CDCNTT18B16** |
+| Ngành học | Công nghệ thông tin |
+| Môn học | React Native |
+| Bài tập | Bài tập 2 — Thiết kế trang chủ ứng dụng học tập |
+| Tên dự án | LearningApp |
+| Tên ứng dụng | KHOI LEARNING APP |
+| Phong cách thiết kế | Bauhaus Studio 2.0 |
+| Năm thực hiện | 2026 |
 
 ---
 
-## 02 / THE CONCEPT
+## 02 / GIỚI THIỆU ỨNG DỤNG
 
-### Learning is more than a routine.
+### Học tập không chỉ là một thói quen.
 
-**KHOI LEARNING APP** là ứng dụng quản lý và theo dõi quá trình học tập cá nhân, được xây dựng bằng React Native trên nền tảng Expo Snack.
+**KHOI LEARNING APP** là ứng dụng theo dõi quá trình học tập cá nhân, được xây dựng bằng React Native trên nền tảng Expo Snack.
 
-Ứng dụng lấy cảm hứng từ trường phái thiết kế Bauhaus, kết hợp hình học cơ bản, màu sắc nguyên bản, typography mạnh mẽ và bố cục Editorial hiện đại.
+Ứng dụng giúp sinh viên theo dõi danh sách môn học, thống kê kết quả, quản lý tiến độ và tạo động lực học tập mỗi ngày.
 
-Thay vì chỉ hiển thị thông tin học tập đơn thuần, ứng dụng hướng đến một trải nghiệm trực quan, sáng tạo và mang đậm dấu ấn cá nhân của người phát triển.
+Giao diện được lấy cảm hứng từ trường phái thiết kế Bauhaus, kết hợp màu sắc tương phản, hình học cơ bản, kiểu chữ mạnh mẽ và bố cục hiện đại.
+
+Thông qua bài tập này, em mong muốn xây dựng một sản phẩm không chỉ đáp ứng yêu cầu về chức năng mà còn mang tính thẩm mỹ và thể hiện dấu ấn cá nhân.
 
 <div align="center">
 
-<img src="images/10-home-after.png" width="85%" alt="KHOI LEARNING APP - Home"/>
+<img src="images/10-home-after.png" width="85%" alt="Giao diện KHOI LEARNING APP"/>
 
-**FIG. 01 — THE LEARNING EXPERIENCE**
+**Hình 01 — Giao diện trang chủ hoàn chỉnh**
 
 </div>
 
 ---
 
-## 03 / LIVE EXPERIENCE
+## 03 / TRẢI NGHIỆM TRỰC TUYẾN
 
 <div align="center">
 
-### Explore. Learn. Create.
+### Khám phá — Học hỏi — Sáng tạo
 
-Trải nghiệm ứng dụng trực tiếp trên Expo Snack.
-
-[![Open LearningApp](https://img.shields.io/badge/OPEN_LEARNINGAPP-D9362B?style=for-the-badge&logo=expo&logoColor=white)](https://snack.expo.dev/@lengockhoi0601/learningapp)
+[![Mở ứng dụng](https://img.shields.io/badge/MỞ_LEARNINGAPP-2149A0?style=for-the-badge&logo=expo&logoColor=white)](https://snack.expo.dev/@lengockhoi0601/learningapp)
 
 </div>
 
-**Link Expo Snack:**
+**Đường dẫn Expo Snack:**
 
 https://snack.expo.dev/@lengockhoi0601/learningapp
 
-Ứng dụng có thể được trải nghiệm thông qua:
+**Hướng dẫn trải nghiệm:**
 
-- Web Preview trên Expo Snack.
-- Android Preview.
-- iOS Preview khi được hỗ trợ.
-- Expo Go trên thiết bị di động tương thích.
+1. Truy cập đường dẫn Expo Snack.
+2. Chọn chế độ xem Web hoặc thiết bị phù hợp.
+3. Chờ ứng dụng tải hoàn tất.
+4. Trải nghiệm các chức năng học tập.
 
 ---
 
-## 04 / DESIGN SYSTEM
+## 04 / PHONG CÁCH THIẾT KẾ
 
-### Form follows function.
+### Hình thức phục vụ công năng.
 
-Hệ thống thiết kế được xây dựng dựa trên nguyên tắc kết hợp giữa tính thẩm mỹ và công năng sử dụng.
+Ứng dụng sử dụng phong cách Bauhaus hiện đại, kết hợp bố cục tạp chí sáng tạo và hệ thống nhận diện thương hiệu cá nhân.
 
-### Color Palette
+### Bảng màu chủ đạo
 
-<div align="center">
-
-| Bauhaus Red | Royal Blue | Primary Yellow | Studio Black | Warm Cream |
+| Màu đỏ | Màu xanh | Màu vàng | Màu đen | Màu kem |
 | :---: | :---: | :---: | :---: | :---: |
-| ![Red](https://img.shields.io/badge/██████-D9362B?style=for-the-badge&color=D9362B) | ![Blue](https://img.shields.io/badge/██████-2149A0?style=for-the-badge&color=2149A0) | ![Yellow](https://img.shields.io/badge/██████-EFC43B?style=for-the-badge&color=EFC43B) | ![Black](https://img.shields.io/badge/██████-181818?style=for-the-badge&color=181818) | ![Cream](https://img.shields.io/badge/██████-F2EFE6?style=for-the-badge&color=F2EFE6) |
+| ![Đỏ](https://img.shields.io/badge/RED-D9362B?style=for-the-badge) | ![Xanh](https://img.shields.io/badge/BLUE-2149A0?style=for-the-badge) | ![Vàng](https://img.shields.io/badge/YELLOW-EFC43B?style=for-the-badge) | ![Đen](https://img.shields.io/badge/BLACK-181818?style=for-the-badge) | ![Kem](https://img.shields.io/badge/CREAM-F2EFE6?style=for-the-badge) |
 | `#D9362B` | `#2149A0` | `#EFC43B` | `#181818` | `#F2EFE6` |
 
-</div>
+### Ý nghĩa màu sắc
 
-### Design Language
-
-| Yếu tố | Đặc điểm thiết kế |
+| Màu sắc | Ý nghĩa |
 | :--- | :--- |
-| Typography | Tiêu đề lớn, đậm, phân cấp rõ ràng |
-| Geometry | Hình tròn, hình vuông, tam giác |
-| Layout | Bento Grid kết hợp Editorial |
-| Color | Tương phản mạnh, màu sắc Bauhaus |
-| Iconography | Ionicons đồng nhất |
-| Illustration | Hình học được xây dựng bằng SVG |
-| Animation | Hiệu ứng xuất hiện và thanh tiến độ |
-| Identity | Logo, thông tin sinh viên và slogan cá nhân |
+| Đỏ | Năng lượng, quyết tâm và thành tựu |
+| Xanh dương | Tri thức, sự tập trung và phát triển |
+| Vàng | Sáng tạo, cảm hứng và lạc quan |
+| Đen | Cá tính, hiện đại và mạnh mẽ |
+| Kem | Cân bằng, nhẹ nhàng và dễ đọc |
+
+### Đặc điểm giao diện
+
+- Sử dụng hình tròn, hình vuông và hình tam giác.
+- Tiêu đề lớn, đậm và có phân cấp rõ ràng.
+- Bố cục thẻ thống kê dạng Bento Grid.
+- Màu sắc tương phản đặc trưng Bauhaus.
+- Biểu tượng Ionicons đồng nhất.
+- Hình minh họa và biểu đồ được xây dựng bằng SVG.
+- Hiệu ứng chuyển động tạo trải nghiệm trực quan.
+- Logo và thông điệp mang dấu ấn cá nhân.
 
 ---
 
-## 05 / LEARNING IN NUMBERS
+## 05 / THỐNG KÊ HỌC TẬP
 
 <div align="center">
 
 | 06 | 04 | 02 | 76% |
 | :---: | :---: | :---: | :---: |
-| **TOTAL COURSES** | **IN PROGRESS** | **COMPLETED** | **OVERALL PROGRESS** |
-| Tổng môn học | Đang học | Hoàn thành | Tiến độ trung bình |
+| **TỔNG MÔN HỌC** | **ĐANG HỌC** | **HOÀN THÀNH** | **TIẾN ĐỘ** |
+| ![06](https://img.shields.io/badge/06-2149A0?style=for-the-badge) | ![04](https://img.shields.io/badge/04-EFC43B?style=for-the-badge) | ![02](https://img.shields.io/badge/02-D9362B?style=for-the-badge) | ![76%](https://img.shields.io/badge/76%25-181818?style=for-the-badge) |
 
 </div>
 
-Các số liệu trên được tính toán từ dữ liệu môn học mẫu trong ứng dụng.
+Các số liệu được tính toán từ dữ liệu môn học mẫu trong ứng dụng.
 
-### My Curriculum
+### Danh sách môn học
 
-| No. | Môn học | Tiến độ | Bài học | Trạng thái |
-| :---: | :--- | :--- | :---: | :--- |
+| STT | Môn học | Tiến độ | Số bài học | Trạng thái |
+| :---: | :--- | :---: | :---: | :--- |
 | 01 | React Native | ![75%](https://img.shields.io/badge/75%25-2149A0) | 12/16 | Đang học |
 | 02 | Node.js | ![60%](https://img.shields.io/badge/60%25-D9362B) | 9/15 | Đang học |
 | 03 | MongoDB | ![40%](https://img.shields.io/badge/40%25-EFC43B) | 4/10 | Đang học |
@@ -152,57 +153,58 @@ Các số liệu trên được tính toán từ dữ liệu môn học mẫu tr
 
 ---
 
-## 06 / CORE FEATURES
+## 06 / CHỨC NĂNG ỨNG DỤNG
 
-### Chức năng chính
+### Chức năng theo yêu cầu đề bài
 
 - [x] Hiển thị lời chào sinh viên.
-- [x] Hiển thị họ tên, MSSV và ngành học.
-- [x] Thống kê tổng số môn học.
-- [x] Thống kê môn đang học và đã hoàn thành.
+- [x] Hiển thị thông tin cá nhân sinh viên.
+- [x] Hiển thị thống kê học tập.
 - [x] Hiển thị danh sách môn học.
-- [x] Hiển thị thanh tiến độ từng môn.
-- [x] Thanh điều hướng BottomMenu giả lập.
-- [x] Tách các thành phần giao diện thành component riêng.
+- [x] Hiển thị thanh menu phía dưới.
+- [x] Tách riêng các thành phần giao diện.
 
-### Chức năng mở rộng
+### Chức năng phát triển thêm
 
-- [x] Bộ lọc danh sách môn học.
-- [x] Biểu đồ tròn tiến độ trung bình.
+- [x] Biểu đồ tròn thể hiện tiến độ trung bình.
+- [x] Bộ lọc môn học theo trạng thái.
+- [x] Hiển thị số bài học đã hoàn thành.
 - [x] Gợi ý môn học cần tiếp tục.
-- [x] Xem chi tiết môn học bằng Modal.
-- [x] Mô phỏng cập nhật tiến độ bài học.
+- [x] Xem thông tin chi tiết môn học.
+- [x] Mô phỏng cập nhật tiến độ học tập.
 - [x] Tự động cập nhật số liệu thống kê.
 - [x] Hiệu ứng chuyển động thanh tiến độ.
-- [x] Điều hướng cuộn đến từng khu vực.
-- [x] Chuỗi ngày học tập minh họa.
-- [x] Thông điệp học tập cá nhân.
+- [x] Điều hướng đến từng khu vực trên trang chủ.
+- [x] Hiển thị chuỗi ngày học tập minh họa.
+- [x] Hiển thị thông điệp truyền cảm hứng.
 
 ---
 
-## 07 / COMPONENT ARCHITECTURE
+## 07 / TỔ CHỨC CÁC COMPONENT
 
-### Modular by design.
+### Thiết kế độc lập — Tái sử dụng linh hoạt.
 
-Ứng dụng được chia thành 13 component riêng biệt, giúp mã nguồn dễ đọc, dễ quản lý, dễ tái sử dụng và thuận tiện mở rộng.
+Ứng dụng được chia thành 13 component riêng biệt nhằm giúp mã nguồn dễ đọc, dễ bảo trì và thuận tiện mở rộng.
 
-| STT | Component | Vai trò |
+| STT | Component | Chức năng |
 | :---: | :--- | :--- |
-| 01 | `Header.js` | Logo, tên ứng dụng và thông báo |
-| 02 | `HeroSection.js` | Lời chào và slogan |
-| 03 | `StudentCard.js` | Thông tin cá nhân sinh viên |
-| 04 | `StatCard.js` | Thẻ thống kê học tập |
-| 05 | `ProgressCard.js` | Biểu đồ tiến độ trung bình |
-| 06 | `FeaturedCourse.js` | Môn học nổi bật |
-| 07 | `CourseFilter.js` | Bộ lọc môn học |
-| 08 | `CourseCard.js` | Thông tin từng môn học |
-| 09 | `StreakCard.js` | Chuỗi ngày học tập minh họa |
-| 10 | `ManifestoCard.js` | Thông điệp học tập |
-| 11 | `GeometricArt.js` | Logo và hình học SVG |
-| 12 | `BottomMenu.js` | Thanh điều hướng dưới cùng |
-| 13 | `Footer.js` | Thông tin tác giả |
+| 01 | **Header.js** | Logo, tên ứng dụng và thông báo |
+| 02 | HeroSection.js | Lời chào và thông điệp học tập |
+| 03 | StudentCard.js | Thông tin cá nhân sinh viên |
+| 04 | **StatCard.js** | Thẻ thống kê học tập |
+| 05 | ProgressCard.js | Biểu đồ tiến độ trung bình |
+| 06 | FeaturedCourse.js | Môn học cần tiếp tục |
+| 07 | CourseFilter.js | Bộ lọc danh sách môn học |
+| 08 | **CourseCard.js** | Hiển thị thông tin môn học |
+| 09 | StreakCard.js | Chuỗi ngày học tập minh họa |
+| 10 | ManifestoCard.js | Thông điệp truyền cảm hứng |
+| 11 | GeometricArt.js | Logo và hình minh họa hình học |
+| 12 | **BottomMenu.js** | Thanh điều hướng phía dưới |
+| 13 | Footer.js | Thông tin tác giả |
 
-### Component Structure
+**Bốn component in đậm là các component bắt buộc theo yêu cầu đề bài.**
+
+### Sơ đồ tổ chức component
 
 ```mermaid
 graph TD
@@ -233,111 +235,124 @@ graph TD
 
 ---
 
-## 08 / THE TRANSFORMATION
+## 08 / QUÁ TRÌNH THAY ĐỔI GIAO DIỆN
 
-### From basic interface to creative experience.
+### Từ giao diện cơ bản đến trải nghiệm sáng tạo.
 
-Quá trình thực hiện được chia thành hai giai đoạn:
+Quá trình thực hiện bài tập được chia thành hai giai đoạn:
 
-- **BEFORE:** Xây dựng giao diện cơ bản, đáp ứng các yêu cầu của đề bài.
-- **AFTER:** Nâng cấp giao diện theo phong cách Bauhaus Studio 2.0, cải thiện nội dung, màu sắc, bố cục và khả năng tương tác.
+- **Trước khi thay đổi:** Xây dựng giao diện cơ bản theo yêu cầu đề bài.
+- **Sau khi thay đổi:** Nâng cấp giao diện theo phong cách Bauhaus Studio 2.0, cải thiện màu sắc, bố cục, nội dung và khả năng tương tác.
 
-### 08.1 — Header Component
+### 08.1 — Thay đổi Header
 
 **Trước khi thay đổi:**
 
-- Lời chào sinh viên đơn giản.
-- Thông tin cá nhân trình bày bằng thẻ cơ bản.
-- Chưa có nhận diện thương hiệu riêng.
+- Hiển thị lời chào đơn giản.
+- Thông tin sinh viên được trình bày bằng thẻ cơ bản.
+- Chưa có logo và thương hiệu riêng.
 
 **Sau khi thay đổi:**
 
 - Bổ sung logo hình học Bauhaus.
-- Xây dựng thương hiệu KHOI LEARNING APP.
+- Thêm tên thương hiệu KHOI LEARNING APP.
+- Nâng cấp kiểu chữ và bố cục.
+- Bổ sung thông điệp học tập.
 - Tách lời chào và thông tin sinh viên thành các component riêng.
-- Bổ sung slogan và minh họa SVG.
 
-| BEFORE — BASIC | AFTER — BAUHAUS |
+| TRƯỚC KHI THAY ĐỔI | SAU KHI THAY ĐỔI |
 | :---: | :---: |
-| <img src="images/01-header-before.png" width="100%"/> | <img src="images/02-header-after.png" width="100%"/> |
-| Header cơ bản | Header nhận diện cá nhân |
-
-### 08.2 — StatCard Component
-
-**Trước khi thay đổi:**
-
-- Ba thẻ thống kê có bố cục ngang.
-- Sử dụng màu pastel và chữ đơn giản.
-
-**Sau khi thay đổi:**
-
-- Bố cục Bento Grid.
-- Màu xanh, vàng và đỏ đặc trưng Bauhaus.
-- Bổ sung icon và typography nổi bật.
-- Kết hợp biểu đồ tiến độ trung bình.
-
-| BEFORE — BASIC | AFTER — BAUHAUS |
-| :---: | :---: |
-| <img src="images/03-statcard-before.png" width="100%"/> | <img src="images/04-statcard-after.png" width="100%"/> |
-| Thống kê cơ bản | Thống kê trực quan |
-
-### 08.3 — CourseCard Component
-
-**Trước khi thay đổi:**
-
-- Hiển thị tên, mô tả và tiến độ môn học.
-- Các thẻ có thiết kế tương đối giống nhau.
-
-**Sau khi thay đổi:**
-
-- Icon và màu sắc riêng cho từng môn học.
-- Hiển thị mã môn, số bài học và trạng thái.
-- Thanh tiến độ có hiệu ứng chuyển động.
-- Bổ sung bộ lọc và chức năng xem chi tiết.
-
-| BEFORE — BASIC | AFTER — BAUHAUS |
-| :---: | :---: |
-| <img src="images/05-coursecard-before.png" width="100%"/> | <img src="images/06-coursecard-after.png" width="100%"/> |
-| Danh sách cơ bản | Danh sách được cá nhân hóa |
-
-### 08.4 — BottomMenu Component
-
-**Trước khi thay đổi:**
-
-- Thanh menu đơn giản.
-- Sử dụng ký hiệu văn bản.
-- Màu sắc nhẹ nhàng.
-
-**Sau khi thay đổi:**
-
-- Thanh điều hướng nền đen.
-- Mục đang chọn nổi bật bằng màu đỏ.
-- Sử dụng bộ icon Ionicons.
-- Hỗ trợ cuộn đến các khu vực tương ứng.
-
-| BEFORE — BASIC | AFTER — BAUHAUS |
-| :---: | :---: |
-| <img src="images/07-bottommenu-before.png" width="100%"/> | <img src="images/08-bottommenu-after.png" width="100%"/> |
-| Menu cơ bản | Menu Bauhaus |
-
-### 08.5 — Home Screen
-
-**Trước khi thay đổi:**
-
-Giao diện đáp ứng các yêu cầu cơ bản của bài tập, tập trung vào việc hiển thị thông tin sinh viên, thống kê và danh sách môn học.
-
-**Sau khi thay đổi:**
-
-Giao diện được nâng cấp toàn diện, kết hợp nhận diện thương hiệu cá nhân, hình học Bauhaus, bố cục Editorial và các chức năng tương tác.
-
-| BEFORE — VERSION 1.0 | AFTER — VERSION 2.0 |
-| :---: | :---: |
-| <img src="images/09-home-before.png" width="100%"/> | <img src="images/10-home-after.png" width="100%"/> |
-| LearningApp Basic | KHOI LEARNING APP |
+| <img src="images/01-header-before.png" width="100%" alt="Header trước khi thay đổi"/> | <img src="images/02-header-after.png" width="100%" alt="Header sau khi thay đổi"/> |
+| Header cơ bản | Header mang nhận diện cá nhân |
 
 ---
 
-## 09 / PROJECT STRUCTURE
+### 08.2 — Thay đổi StatCard
+
+**Trước khi thay đổi:**
+
+- Ba thẻ thống kê được bố trí theo hàng ngang.
+- Sử dụng màu pastel và kiểu chữ đơn giản.
+
+**Sau khi thay đổi:**
+
+- Thiết kế bố cục Bento Grid.
+- Sử dụng ba màu xanh, vàng và đỏ.
+- Bổ sung biểu tượng cho từng thẻ.
+- Tăng kích thước chữ số thống kê.
+- Kết hợp biểu đồ tròn thể hiện tiến độ trung bình.
+
+| TRƯỚC KHI THAY ĐỔI | SAU KHI THAY ĐỔI |
+| :---: | :---: |
+| <img src="images/03-statcard-before.png" width="100%" alt="StatCard trước khi thay đổi"/> | <img src="images/04-statcard-after.png" width="100%" alt="StatCard sau khi thay đổi"/> |
+| Thống kê cơ bản | Thống kê trực quan theo phong cách Bauhaus |
+
+---
+
+### 08.3 — Thay đổi CourseCard
+
+**Trước khi thay đổi:**
+
+- Hiển thị tên và mô tả môn học.
+- Thanh tiến độ có thiết kế đơn giản.
+- Các thẻ môn học có bố cục tương tự nhau.
+
+**Sau khi thay đổi:**
+
+- Bổ sung biểu tượng riêng cho từng môn học.
+- Sử dụng màu sắc đặc trưng.
+- Hiển thị mã môn học và số bài học.
+- Bổ sung trạng thái học tập.
+- Tạo hiệu ứng chuyển động thanh tiến độ.
+- Hỗ trợ lọc và xem chi tiết môn học.
+
+| TRƯỚC KHI THAY ĐỔI | SAU KHI THAY ĐỔI |
+| :---: | :---: |
+| <img src="images/05-coursecard-before.png" width="100%" alt="CourseCard trước khi thay đổi"/> | <img src="images/06-coursecard-after.png" width="100%" alt="CourseCard sau khi thay đổi"/> |
+| Danh sách môn học cơ bản | Danh sách môn học được nâng cấp |
+
+---
+
+### 08.4 — Thay đổi BottomMenu
+
+**Trước khi thay đổi:**
+
+- Thanh menu có thiết kế đơn giản.
+- Sử dụng ký hiệu văn bản.
+- Màu sắc chưa có điểm nhấn.
+
+**Sau khi thay đổi:**
+
+- Sử dụng nền đen đặc trưng Bauhaus.
+- Mục đang chọn được làm nổi bật bằng màu đỏ.
+- Thay ký hiệu văn bản bằng biểu tượng Ionicons.
+- Hỗ trợ điều hướng cuộn đến từng khu vực.
+
+| TRƯỚC KHI THAY ĐỔI | SAU KHI THAY ĐỔI |
+| :---: | :---: |
+| <img src="images/07-bottommenu-before.png" width="100%" alt="BottomMenu trước khi thay đổi"/> | <img src="images/08-bottommenu-after.png" width="100%" alt="BottomMenu sau khi thay đổi"/> |
+| Thanh menu cơ bản | Thanh điều hướng Bauhaus |
+
+---
+
+### 08.5 — Thay đổi giao diện trang chủ
+
+**Trước khi thay đổi:**
+
+Giao diện đáp ứng các yêu cầu cơ bản của đề bài, tập trung vào lời chào, thông tin sinh viên, thống kê và danh sách môn học.
+
+**Sau khi thay đổi:**
+
+Giao diện được nâng cấp toàn diện với thương hiệu cá nhân, hệ thống màu sắc Bauhaus, hình minh họa, biểu đồ tiến độ và các chức năng tương tác.
+
+| PHIÊN BẢN CƠ BẢN 1.0 | PHIÊN BẢN BAUHAUS 2.0 |
+| :---: | :---: |
+| <img src="images/09-home-before.png" width="100%" alt="Trang chủ trước khi thay đổi"/> | <img src="images/10-home-after.png" width="100%" alt="Trang chủ sau khi thay đổi"/> |
+| LearningApp cơ bản | KHOI LEARNING APP |
+
+---
+
+## 09 / CẤU TRÚC THƯ MỤC
 
 ```text
 React-Native/
@@ -381,17 +396,32 @@ React-Native/
         └── README.md
 ```
 
+### Vai trò các thư mục và tập tin
+
+| Tên | Chức năng |
+| :--- | :--- |
+| components/ | Chứa các thành phần giao diện |
+| constants/ | Quản lý màu sắc và thông tin cá nhân |
+| data/ | Chứa dữ liệu môn học mẫu |
+| assets/ | Chứa tài nguyên ứng dụng |
+| images/ | Chứa ảnh minh chứng trước và sau khi thay đổi |
+| App.js | Tập tin chính của ứng dụng |
+| app.json | Cấu hình ứng dụng Expo |
+| index.js | Điểm khởi chạy ứng dụng |
+| package.json | Quản lý các thư viện |
+| README.md | Tài liệu giới thiệu và hướng dẫn |
+
 ---
 
-## 10 / TECHNOLOGY STACK
+## 10 / CÔNG NGHỆ SỬ DỤNG
 
 <div align="center">
 
 ![React Native](https://img.shields.io/badge/React_Native-2149A0?style=for-the-badge&logo=react&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-181818?style=for-the-badge&logo=expo&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-181818?style=for-the-badge&logo=expo)
 ![JavaScript](https://img.shields.io/badge/JavaScript-EFC43B?style=for-the-badge&logo=javascript&logoColor=black)
 ![SVG](https://img.shields.io/badge/SVG-D9362B?style=for-the-badge&logo=svg&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github)
 
 </div>
 
@@ -399,123 +429,126 @@ React-Native/
 | :--- | :--- |
 | React Native | Xây dựng giao diện ứng dụng |
 | Expo Snack | Phát triển và chạy ứng dụng trực tuyến |
-| JavaScript ES6+ | Xử lý dữ liệu và chức năng |
-| StyleSheet | Thiết kế giao diện |
+| JavaScript | Xử lý dữ liệu và chức năng |
+| StyleSheet | Định dạng và thiết kế giao diện |
+| Flexbox | Sắp xếp bố cục |
 | React Hooks | Quản lý trạng thái và hiệu ứng |
 | Ionicons | Hiển thị biểu tượng |
-| react-native-svg | Logo, hình học và biểu đồ |
-| Animated API | Hiệu ứng chuyển động |
+| react-native-svg | Xây dựng logo, hình học và biểu đồ |
+| Animated API | Tạo hiệu ứng chuyển động |
 | GitHub | Lưu trữ mã nguồn và tài liệu |
 
 ---
 
-## 11 / GETTING STARTED
+## 11 / HƯỚNG DẪN CHẠY ỨNG DỤNG
 
-### Cách 1 — Chạy trực tuyến
+### Cách 1 — Chạy trực tuyến bằng Expo Snack
 
-1. Truy cập đường dẫn Expo Snack.
-2. Chọn Web, Android hoặc iOS Preview phù hợp.
-3. Chờ ứng dụng tải hoàn tất.
-4. Trải nghiệm giao diện KHOI LEARNING APP.
+Đây là cách được sử dụng chính trong quá trình thực hiện bài tập.
 
-[![Run on Expo](https://img.shields.io/badge/RUN_ON_EXPO-2149A0?style=for-the-badge&logo=expo&logoColor=white)](https://snack.expo.dev/@lengockhoi0601/learningapp)
+[![Chạy ứng dụng](https://img.shields.io/badge/CHẠY_ỨNG_DỤNG-D9362B?style=for-the-badge&logo=expo&logoColor=white)](https://snack.expo.dev/@lengockhoi0601/learningapp)
 
 ### Cách 2 — Chạy trên máy tính
 
 Yêu cầu cài đặt Node.js và npm.
 
+**Bước 1:** Tải mã nguồn.
+
 ```bash
 git clone https://github.com/lengockhoi-0601/React-Native.git
 ```
+
+**Bước 2:** Di chuyển đến thư mục bài tập.
 
 ```bash
 cd React-Native/Bai02/Bt02
 ```
 
+**Bước 3:** Cài đặt thư viện.
+
 ```bash
 npm install
 ```
+
+**Bước 4:** Khởi chạy Expo.
 
 ```bash
 npx expo start
 ```
 
-Sau khi Expo khởi động, lựa chọn môi trường chạy phù hợp.
-
-> Ưu tiên trải nghiệm trên Expo Snack để sử dụng môi trường đã được cấu hình cho bài tập.
+Ưu tiên sử dụng Expo Snack để trải nghiệm ứng dụng trong môi trường đã được cấu hình cho bài tập.
 
 ---
 
-## 12 / ASSIGNMENT CHECKLIST
+## 12 / ĐỐI CHIẾU YÊU CẦU ĐỀ BÀI
 
-### Đối chiếu yêu cầu đề bài
-
-| STT | Yêu cầu | Component / Nội dung | Kết quả |
+| STT | Yêu cầu | Nội dung thực hiện | Kết quả |
 | :---: | :--- | :--- | :---: |
-| 01 | Hiển thị lời chào | HeroSection | Hoàn thành |
-| 02 | Thông tin sinh viên | StudentCard | Hoàn thành |
-| 03 | Thống kê môn học | StatCard | Hoàn thành |
-| 04 | Danh sách môn học | CourseCard | Hoàn thành |
-| 05 | Menu dưới cùng | BottomMenu | Hoàn thành |
-| 06 | Tách component Header | Header.js | Hoàn thành |
-| 07 | Tách component StatCard | StatCard.js | Hoàn thành |
-| 08 | Tách component CourseCard | CourseCard.js | Hoàn thành |
-| 09 | Tách component BottomMenu | BottomMenu.js | Hoàn thành |
-| 10 | Minh chứng thay đổi giao diện | 10 ảnh BEFORE – AFTER | Hoàn thành |
-| 11 | Link ứng dụng Expo | LearningApp | Hoàn thành |
-| 12 | Mã nguồn và tài liệu | GitHub / README.md | Hoàn thành |
+| 01 | Hiển thị lời chào | HeroSection | Đạt |
+| 02 | Thông tin sinh viên | StudentCard | Đạt |
+| 03 | Thống kê học tập | StatCard | Đạt |
+| 04 | Danh sách môn học | CourseCard | Đạt |
+| 05 | Menu phía dưới | BottomMenu | Đạt |
+| 06 | Tách component Header | Header.js | Đạt |
+| 07 | Tách component StatCard | StatCard.js | Đạt |
+| 08 | Tách component CourseCard | CourseCard.js | Đạt |
+| 09 | Tách component BottomMenu | BottomMenu.js | Đạt |
+| 10 | Thay đổi giao diện component | Bauhaus Studio 2.0 | Đạt |
+| 11 | Ảnh minh chứng | 10 ảnh trước và sau | Đạt |
+| 12 | Đường dẫn ứng dụng | Expo Snack — LearningApp | Đạt |
+| 13 | Lưu trữ mã nguồn | GitHub — Bai02/Bt02 | Đạt |
 
-### Phạm vi ứng dụng
+### Phạm vi thực hiện
 
-Đây là sản phẩm thực hành thiết kế giao diện React Native.
+Ứng dụng được xây dựng nhằm thực hành thiết kế giao diện React Native.
 
-Dữ liệu môn học được xây dựng dưới dạng dữ liệu mẫu. Chức năng cập nhật tiến độ hoạt động trong phiên chạy hiện tại, chưa kết nối cơ sở dữ liệu hoặc lưu trữ lâu dài.
+Dữ liệu môn học và chuỗi ngày học tập là dữ liệu minh họa. Chức năng cập nhật tiến độ hoạt động trong phiên chạy hiện tại, chưa kết nối cơ sở dữ liệu.
 
-BottomMenu được triển khai dưới dạng điều hướng cuộn trang, phù hợp với yêu cầu menu giả lập của bài tập.
+Thanh BottomMenu được triển khai dưới dạng điều hướng cuộn trang, phù hợp với yêu cầu menu giả lập của đề bài.
 
 ---
 
-## 13 / LEARNING OUTCOMES
+## 13 / KẾT QUẢ ĐẠT ĐƯỢC
 
-Thông qua bài tập này, em đã thực hành và củng cố các kiến thức:
+Thông qua bài tập, em đã củng cố và thực hành các kiến thức:
 
-- Xây dựng giao diện bằng React Native.
+- Xây dựng giao diện ứng dụng bằng React Native.
 - Sử dụng View, Text, ScrollView và TouchableOpacity.
-- Tổ chức và tái sử dụng component.
+- Tách và tái sử dụng các component.
 - Truyền dữ liệu giữa các component bằng props.
-- Quản lý trạng thái với useState.
+- Quản lý trạng thái bằng useState.
 - Sử dụng useEffect và useRef.
 - Thiết kế bố cục bằng Flexbox.
-- Xây dựng hình học và biểu đồ bằng SVG.
-- Tạo hiệu ứng bằng Animated API.
-- Phát triển ứng dụng trực tuyến bằng Expo Snack.
+- Xây dựng hình minh họa và biểu đồ SVG.
+- Tạo hiệu ứng chuyển động.
+- Phát triển ứng dụng bằng Expo Snack.
 - Quản lý mã nguồn và tài liệu bằng GitHub.
 
-Bên cạnh kiến thức lập trình, bài tập còn giúp em rèn luyện tư duy thiết kế giao diện, xây dựng hệ thống màu sắc và tạo ra sản phẩm mang dấu ấn cá nhân.
+Bên cạnh kiến thức lập trình, em còn rèn luyện tư duy thiết kế, khả năng phối hợp màu sắc, tổ chức bố cục và xây dựng sản phẩm mang dấu ấn cá nhân.
 
 ---
 
-## 14 / PERSONAL MANIFESTO
+## 14 / THÔNG ĐIỆP CÁ NHÂN
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=EFC43B&height=150&text=STAY%20CURIOUS.&fontSize=36&fontColor=181818&desc=KEEP%20CREATING.&descSize=24&descAlignY=75" width="100%"/>
 
-<br/>
+### Luôn tò mò. Tiếp tục sáng tạo.
 
-**Luôn tò mò. Không ngừng học hỏi. Tiếp tục sáng tạo.**
-
-Học tập không chỉ là tiếp nhận kiến thức,
-mà còn là hành trình khám phá, thực hành
+Học tập không chỉ là tiếp nhận kiến thức,  
+mà còn là hành trình khám phá, thực hành  
 và tạo ra những điều có giá trị.
 
-**— KHOI LEARNING APP / MANIFESTO**
+Mỗi ngày học tập là một cơ hội để hoàn thiện bản thân.
+
+**— KHOI LEARNING APP**
 
 </div>
 
 ---
 
-## 15 / THE CREATOR
+## 15 / THÔNG TIN TÁC GIẢ
 
 <div align="center">
 
@@ -525,21 +558,21 @@ và tạo ra những điều có giá trị.
 
 **CDCNTT18B16**
 
-INFORMATION TECHNOLOGY STUDENT
+Sinh viên ngành Công nghệ thông tin
 
-*Mobile & Web Development*
+*Định hướng phát triển ứng dụng di động và website*
 
-[![GitHub](https://img.shields.io/badge/GITHUB-lengockhoi--0601-181818?style=for-the-badge&logo=github)](https://github.com/lengockhoi-0601)
+[![GitHub](https://img.shields.io/badge/GitHub-lengockhoi--0601-181818?style=for-the-badge&logo=github)](https://github.com/lengockhoi-0601)
 
-[![Expo](https://img.shields.io/badge/EXPO-LEARNINGAPP-2149A0?style=for-the-badge&logo=expo)](https://snack.expo.dev/@lengockhoi0601/learningapp)
+[![Expo](https://img.shields.io/badge/Expo-LearningApp-2149A0?style=for-the-badge&logo=expo)](https://snack.expo.dev/@lengockhoi0601/learningapp)
 
 <br/>
 
-**DESIGNED & DEVELOPED BY LÊ NGỌC KHÔI**
+**THIẾT KẾ VÀ PHÁT TRIỂN BỞI LÊ NGỌC KHÔI**
 
 **KHOI LEARNING APP — BAUHAUS STUDIO 2.0**
 
-React Native · Assignment 02 · 2026
+React Native · Bài tập 02 · 2026
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:D9362B,33:2149A0,66:EFC43B,100:181818&height=15&section=footer" width="100%"/>
 

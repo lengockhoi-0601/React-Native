@@ -1,0 +1,14 @@
+export const categories = ['Tất cả', 'Áo', 'Quần', 'Giày', 'Phụ kiện'];
+export const bannerImage = 'https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&q=85';
+const image = (id) => 'https://images.unsplash.com/photo-' + id + '?w=800&q=85';
+export const products = [
+  { id:'KS001', name:'Seoul Basic Tee', category:'Áo', price:249000, oldPrice:299000, image:image('1521572163474-6864f9cf17ab'), color:'Trắng kem', swatch:'#E8DDCE', sizes:['S','M','L','XL'], tag:'BEST SELLER', rating:4.9, description:'Áo thun cotton mềm mại, form oversize thoải mái. Món đồ cơ bản cho mọi outfit hằng ngày.' },
+  { id:'KS002', name:'Cloud Hoodie', category:'Áo', price:459000, oldPrice:529000, image:image('1556821840-3a63f95609a7'), color:'Xám nhạt', swatch:'#BDBDB8', sizes:['S','M','L','XL'], tag:'NEW', rating:4.8, description:'Hoodie form rộng với chất liệu mềm, ấm áp cho những buổi dạo phố.' },
+  { id:'KS003', name:'Sunday Linen Shirt', category:'Áo', price:349000, oldPrice:399000, image:image('1598033129183-c4f50c736f10'), color:'Be', swatch:'#CCB99F', sizes:['S','M','L','XL'], tag:'NEW', rating:4.7, description:'Sơ mi nhẹ nhàng, thanh lịch, dễ phối khi đi học, đi làm hoặc dạo phố.' },
+  { id:'KS004', name:'Soft Wide Pants', category:'Quần', price:399000, oldPrice:469000, image:image('1624378439575-d8705ad7ae80'), color:'Nâu be', swatch:'#AC977F', sizes:['S','M','L','XL'], tag:'POPULAR', rating:4.8, description:'Quần ống rộng phong cách Seoul, thiết kế tối giản và dễ phối đồ.' },
+  { id:'KS005', name:'Sage Cardigan', category:'Áo', price:489000, oldPrice:559000, image:image('1434389677669-e08b4cac3105'), color:'Xanh sage', swatch:'#8E9F83', sizes:['S','M','L'], tag:'LIMITED', rating:4.9, description:'Áo len mềm mại, tạo điểm nhấn nhẹ nhàng vào những ngày se lạnh.' },
+  { id:'KS006', name:'Everyday Sneakers', category:'Giày', price:599000, oldPrice:699000, image:image('1549298916-b41d501d3772'), color:'Trắng be', swatch:'#EBE4D8', sizes:['38','39','40','41','42'], tag:'BEST SELLER', rating:4.9, description:'Sneaker lifestyle, kiểu dáng đơn giản, phù hợp đi lại mỗi ngày.' },
+  { id:'KS007', name:'Daily Canvas Bag', category:'Phụ kiện', price:189000, oldPrice:229000, image:image('1553062407-98eeb64c6a62'), color:'Kem', swatch:'#E7DCCA', sizes:['Free Size'], tag:'NEW', rating:4.7, description:'Túi thời trang tiện dụng, dễ kết hợp với trang phục hằng ngày.' },
+  { id:'KS008', name:'Studio Cap', category:'Phụ kiện', price:159000, oldPrice:199000, image:image('1588850561407-ed78c282e89b'), color:'Be', swatch:'#C7B59E', sizes:['Free Size'], tag:'POPULAR', rating:4.8, description:'Mũ tối giản, tạo điểm nhấn cho các outfit casual và streetwear.' },
+];
+export default products;
